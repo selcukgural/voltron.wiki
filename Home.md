@@ -67,3 +67,16 @@ str_insert("merhaba dunya", "rr", 3); //"merrrhaba dunya"
 str_insert("la", "la", 1); //llaa
 str_insert("selam", "lma", 2); //"selmalam"
 ```
+
+## str_remove
+```C
+char *str_remove(const char *source, const size_t start, const size_t count);
+```
+* Her şey yolundaysa geriye dinamik yaratılmış bir dizinin adresini döner.
+* Belleğin yetersiz olması durumunda _NULL_ pointer
+```C
+str_remove("hava nasil oralarda", 14, 3); //"hava nasil orada"
+str_remove("hav hav", 0, 4); //"hav"
+str_remove("nbrsin", 3, 3); //"nbr"
+str_remove("selamlar nasilsin", 5, 3); //"selam nasilsin"
+```

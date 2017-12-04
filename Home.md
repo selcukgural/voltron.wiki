@@ -39,8 +39,12 @@ char *str_padright(const char *source, const size_t totalwidth, const char pdchr
 * totalwidth, source ile gelen diziden uzunsa source' un adresi.
 * Belleğin yetersiz olması durumunda _NULL_ pointer
 ```C
-str_padright("11", 4, '0'); //"1100"
-str_padright("Turkiy", 7, 'e'); //Turkiye
+char *nstr1 = str_padright("11", 4, '0'); //"1100"
+//
+free(nstr1);
+char *nstr2 = str_padright("Turkiy", 7, 'e'); //Turkiye
+//
+free(nstr2);
 ```
 
 ## str_padleft
@@ -51,8 +55,12 @@ char *str_padleft(const char *source, const size_t totalwidth, const char pdchr)
 * totalwidth, source ile gelen diziden uzunsa source' un adresi.
 * Belleğin yetersiz olması durumunda _NULL_ pointer
 ```C
-str_padleft("11", 4, '0'); //"0011"
-str_padleft("22", 4, '1'); //"1122"
+char *nstr1 = str_padleft("11", 4, '0'); //"0011"
+//
+free(nstr1);
+char *nstr2 = str_padleft("22", 4, '1'); //"1122"
+//
+free(nstr2);
 ```
 
 ## str_insert
@@ -62,10 +70,18 @@ char *str_insert(const char *source, const char *insert_value, const size_t star
 * Her şey yolundaysa geriye dinamik yaratılmış bir dizinin adresini döner.
 * Belleğin yetersiz olması durumunda _NULL_ pointer
 ```C
-str_insert("lma", "e", 0); //"elma"
-str_insert("merhaba dunya", "rr", 3); //"merrrhaba dunya"
-str_insert("la", "la", 1); //llaa
-str_insert("selam", "lma", 2); //"selmalam"
+char *nstr1 = str_insert("lma", "e", 0); //"elma"
+//
+free(nstr1);
+char *nstr2 = str_insert("merhaba dunya", "rr", 3); //"merrrhaba dunya"
+//
+free(nstr2);
+char *nstr3 = str_insert("la", "la", 1); //llaa
+//
+free(nstr3);
+char *nstr4 = str_insert("selam", "lma", 2); //"selmalam"
+//
+free(nstr4);
 ```
 
 ## str_remove
@@ -75,10 +91,18 @@ char *str_remove(const char *source, const size_t start, const size_t count);
 * Her şey yolundaysa geriye dinamik yaratılmış bir dizinin adresini döner.
 * Belleğin yetersiz olması durumunda _NULL_ pointer
 ```C
-str_remove("hava nasil oralarda", 14, 3); //"hava nasil orada"
-str_remove("hav hav", 0, 4); //"hav"
-str_remove("nbrsin", 3, 3); //"nbr"
-str_remove("selamlar nasilsin", 5, 3); //"selam nasilsin"
+char *nstr1 = str_remove("hava nasil oralarda", 14, 3); //"hava nasil orada"
+//
+free(nstr1);
+char *nstr2 = str_remove("hav hav", 0, 4); //"hav"
+//
+free(nstr2);
+char *nstr3 = str_remove("nbrsin", 3, 3); //"nbr"
+//
+free(nstr3);
+char *nstr4 = str_remove("selamlar nasilsin", 5, 3); //"selam nasilsin"
+//
+free(nstr4);
 ```
 
 ## str_replace
@@ -88,9 +112,19 @@ char *str_replace(const char *source, const char chr, const char rep_chr);
 * Her şey yolundaysa geriye dinamik yaratılmış bir dizinin adresini döner.
 * Belleğin yetersiz olması durumunda _NULL_ pointer
 ```C
-str_replace("ah bu ben", 'h', 'y'); //"ay bu ben"
-str_replace("ah bu ben", ' ', '|'); //"ah|bu|ben"
-str_replace("sen ve ben", 's', 'b'); //"ben ve ben"
-str_replace("nasil gidiyor.", '.', '?'); //"nasil gidiyor?"
-str_replace("vallah", 'v', 'y'); //"yallah"
+char *nstr1 = str_replace("ah bu ben", 'h', 'y'); //"ay bu ben"
+//
+free(nstr1);
+char *nstr2 = str_replace("ah bu ben", ' ', '|'); //"ah|bu|ben"
+//
+free(nstr2);
+char *nstr3 = str_replace("sen ve ben", 's', 'b'); //"ben ve ben"
+//
+free(nstr3);
+char *nstr4 = str_replace("nasil gidiyor.", '.', '?'); //"nasil gidiyor?"
+//
+free(nstr4);
+char *nstr5 = str_replace("vallah", 'v', 'y'); //"yallah"
+//
+free(nstr5);
 ```

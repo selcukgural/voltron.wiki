@@ -54,3 +54,16 @@ char *str_padleft(const char *source, const size_t totalwidth, const char pdchr)
 str_padleft("11", 4, '0'); //"0011"
 str_padleft("22", 4, '1'); //"1122"
 ```
+
+## str_insert
+```C
+char *str_insert(const char *source, const char *insert_value, const size_t startpos);
+```
+* Her şey yolundaysa geriye dinamik yaratılmış bir dizinin adresini döner.
+* Belleğin yetersiz olması durumunda _NULL_ pointer
+```C
+str_insert("lma", "e", 0); //"elma"
+str_insert("merhaba dunya", "rr", 3); //"merrrhaba dunya"
+str_insert("la", "la", 1); //llaa
+str_insert("selam", "lma", 2); //"selmalam"
+```

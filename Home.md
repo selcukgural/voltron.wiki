@@ -30,3 +30,27 @@ str_endswith("merhaba dunya", "  dunya", 0); //false non zero
 str_endswith("merhaba dunya", " dunya ", 0); //false non zero
 str_endswith("selamlar nasilsin nasil gidiyoR", "GiDiYOr", 1); //false non zero
 ```
+
+## str_padright
+```C
+char *str_padright(const char *source, const size_t totalwidth, const char pdchr);
+```
+* Her şey yolundaysa geriye dinamik yaratılmış bir dizinin adresini döner.
+* totalwidth, source ile gelen diziden uzunsa source' un adresi.
+* Belleğin yetersiz olması durumunda _NULL_ pointer
+```C
+str_padright("11", 4, '0'); //"1100"
+str_padright("Turkiy", 7, 'e'); //Turkiye
+```
+
+## str_padleft
+```C
+char *str_padleft(const char *source, const size_t totalwidth, const char pdchr);
+```
+* Her şey yolundaysa geriye dinamik yaratılmış bir dizinin adresini döner.
+* totalwidth, source ile gelen diziden uzunsa source' un adresi.
+* Belleğin yetersiz olması durumunda _NULL_ pointer
+```C
+str_padleft("11", 4, '0'); //"0011"
+str_padleft("22", 4, '1'); //"1122"
+```

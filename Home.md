@@ -80,3 +80,17 @@ str_remove("hav hav", 0, 4); //"hav"
 str_remove("nbrsin", 3, 3); //"nbr"
 str_remove("selamlar nasilsin", 5, 3); //"selam nasilsin"
 ```
+
+## str_replace
+```C
+char *str_replace(const char *source, const char chr, const char rep_chr);
+```
+* Her şey yolundaysa geriye dinamik yaratılmış bir dizinin adresini döner.
+* Belleğin yetersiz olması durumunda _NULL_ pointer
+```C
+str_replace("ah bu ben", 'h', 'y'); //"ay bu ben"
+str_replace("ah bu ben", ' ', '|'); //"ah|bu|ben"
+str_replace("sen ve ben", 's', 'b'); //"ben ve ben"
+str_replace("nasil gidiyor.", '.', '?'); //"nasil gidiyor?"
+str_replace("vallah", 'v', 'y'); //"yallah"
+```
